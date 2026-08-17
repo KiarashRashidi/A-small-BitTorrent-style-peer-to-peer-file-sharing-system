@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "tracker": {
+    "host": "127.0.0.1",
+    "port": 45776,
+    "interval": 1
+  },
+  "seed": {
+    "port": 45778,
+    "peer_id": "-PYBTSEED-0000000001"
+  },
+  "leecher": {
+    "port": 45779,
+    "peer_id": "-PYBTLEECH-000000001"
+  },
+  "torrents": [
+    {
+      "name": "sample-bundle",
+      "info_hash": "f2bbe8d681a29c53f5bcee6e7d6a5778db9be28c",
+      "piece_count": 10,
+      "verified_pieces": 10,
+      "complete": true,
+      "downloaded_bytes": 157300,
+      "uploaded_bytes": 0,
+      "tracker": "http://127.0.0.1:45776/announce"
+    },
+    {
+      "name": "sample-single.bin",
+      "info_hash": "1bb203ec873729dbb5e189ab60731f1cb888ca88",
+      "piece_count": 13,
+      "verified_pieces": 13,
+      "complete": true,
+      "downloaded_bytes": 207251,
+      "uploaded_bytes": 0,
+      "tracker": "http://127.0.0.1:45776/announce"
+    }
+  ]
+}

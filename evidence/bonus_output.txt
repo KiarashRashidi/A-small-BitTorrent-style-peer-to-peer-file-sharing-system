@@ -1,0 +1,28 @@
+BITTORRENT BONUS FEATURES - DETERMINISTIC DEMONSTRATION
+==================================================================
+
+BONUS 1: CORRUPTED PIECE RECOVERY
+  Corrupted upload rejected     : True
+  Automatic recovery completed  : True
+  Verified pieces               : 7/7
+
+BONUS 2: DOWNLOADING PEER BECOMES UPLOADER
+  Relay completed first        : True
+  Consumer completed           : True
+  Relay uploaded               : 82000 bytes
+  Consumer downloaded          : 82000 bytes
+  Transfer path                : Seeder -> Relay -> Consumer
+
+BONUS 3: RESUME INTERRUPTED DOWNLOAD
+  Verified before restart      : 1/5
+  RESUME event logged          : True
+  Completed after restart      : True
+  Verified after restart       : 5/5
+
+BONUS 4: RAREST-FIRST SELECTION
+  Availability                 : {'0': 2, '1': 2, '2': 1, '3': 1, '4': 3, '5': 0}
+  Missing pieces               : [0, 1, 2, 3, 4]
+  First selected               : piece 2
+  Reason                       : lowest availability among missing pieces
+
+FINAL_BONUS_RESULT = PASS

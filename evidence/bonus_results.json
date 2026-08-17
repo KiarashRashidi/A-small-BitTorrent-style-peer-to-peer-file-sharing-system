@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "scenarios": [
+    {
+      "scenario": "corruption-recovery",
+      "rejected_corrupt_piece": true,
+      "recovered_and_completed": true,
+      "verified_pieces": 7,
+      "piece_count": 7
+    },
+    {
+      "scenario": "peer-relay",
+      "relay_completed_before_consumer": true,
+      "consumer_completed": true,
+      "relay_uploaded_bytes": 82000,
+      "consumer_downloaded_bytes": 82000,
+      "relay_verified_pieces": 6,
+      "consumer_verified_pieces": 6,
+      "piece_count": 6
+    },
+    {
+      "scenario": "resume",
+      "verified_before_restart": 1,
+      "resume_event_logged": true,
+      "completed_after_restart": true,
+      "verified_after_restart": 5,
+      "piece_count": 5
+    }
+  ],
+  "rarest_first": {
+    "algorithm": "rarest-first",
+    "example_availability": {
+      "0": 2,
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 3,
+      "5": 0
+    },
+    "missing": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "selected_first": 2,
+    "reason": "lowest availability among missing pieces"
+  }
+}

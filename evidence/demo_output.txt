@@ -1,0 +1,26 @@
+BITTORRENT FINAL PROJECT - END-TO-END TRANSCRIPT
+================================================================
+TRACKER_READY host=127.0.0.1 port=45776 interval=1s
+SEED_READY peer_id=b'-PYBTSEED-0000000001' port=45778 torrents=2
+LEECHER_READY peer_id=b'-PYBTLEECH-000000001' port=45779 torrents=2
+
+APPLICATION-LEVEL CHECKS
+- Tracker HTTP announce: started / regular / completed / stopped
+- Peer handshake: protocol string, info_hash, peer_id
+- Peer wire messages: bitfield, interested, unchoke, request, piece, have
+- SHA-1 verification: every downloaded piece
+
+TORRENT sample-bundle
+  info_hash       = f2bbe8d681a29c53f5bcee6e7d6a5778db9be28c
+  piece_count     = 10
+  verified_pieces = 10/10
+  downloaded      = 157300 bytes
+  result          = PASS
+TORRENT sample-single.bin
+  info_hash       = 1bb203ec873729dbb5e189ab60731f1cb888ca88
+  piece_count     = 13
+  verified_pieces = 13/13
+  downloaded      = 207251 bytes
+  result          = PASS
+
+FINAL_RESULT = PASS
